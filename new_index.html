@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>redSBA — разработчик</title>
+<style>
+  :root {
+    --bg: #f7f5f2;
+    --surface: #ffffff;
+    --text: #1d1b19;
+    --muted: #6b6560;
+    --accent: #e0463c;
+    --border: #e4dfd9;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141312;
+      --surface: #1f1d1b;
+      --text: #f2efeb;
+      --muted: #a39d97;
+      --accent: #ff6b61;
+      --border: #2e2b28;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141312;
+    --surface: #1f1d1b;
+    --text: #f2efeb;
+    --muted: #a39d97;
+    --accent: #ff6b61;
+    --border: #2e2b28;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%;
+    object-fit: cover;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px; font-weight: 700; margin: 0 auto 16px;
+  }
+  .char-banner {
+    margin: 24px auto 0;
+    max-width: 480px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .char-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  .tag { color: var(--muted); margin: 0; }
+  .about {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px; margin-bottom: 48px;
+  }
+  .about p { margin: 0 0 12px; }
+  .about p:last-child { margin-bottom: 0; }
+  h2 { font-size: 1.4rem; margin: 0 0 20px; }
+  .projects { display: grid; gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 20px 24px;
+    text-decoration: none; color: inherit;
+    transition: border-color .2s, transform .2s;
+    display: block;
+  }
+  .card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: none; }
+  .card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .thumb { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 14px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+  .link { color: var(--accent); font-size: .9rem; font-weight: 600; word-break: break-all; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 56px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="avatar" src="logo.png" alt="redSBA">
+    <h1>redSBA</h1>
+    <p class="tag">разработчик · 11 лет · вайбкодер</p>
+    <div class="char-banner">
+      <img src="character.jpg" alt="Персонаж в ушанке">
+    </div>
+  </header>
+
+  <section class="about">
+    <p>redSBA — 11-летний гений, который вайбкодит всякую фигню. Код пишется быстро, идеи появляются быстрее, а результат иногда работает, а иногда — нет, но всегда с душой.</p>
+    <p>Делает игры, моды и короткометражки, экспериментирует со всем, до чего дотягивается.</p>
+  </section>
+
+  <h2>Проекты</h2>
+  <div class="projects">
+    <a class="card" href="https://redsba.github.io/taf/" target="_blank" rel="noopener">
+      <img class="thumb" src="taf.png" alt="turning a femboy">
+      <h3>turning a femboy</h3>
+      <p>Короткометражка.</p>
+      <span class="link">redsba.github.io/taf/</span>
+    </a>
+    <a class="card" href="https://redsba.github.io/mods/" target="_blank" rel="noopener">
+      <h3>redSBA mod SBA</h3>
+      <p>Мод для SBA.</p>
+      <span class="link">redsba.github.io/mods/</span>
+    </a>
+    <a class="card" href="https://redsba.github.io/thmod/" target="_blank" rel="noopener">
+      <h3>tiny hole mod</h3>
+      <p>Мод Tiny Hole.</p>
+      <span class="link">redsba.github.io/thmod/</span>
+    </a>
+  </div>
+
+  <footer>© redSBA</footer>
+</div>
+</body>
+</html>
