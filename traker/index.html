@@ -1,0 +1,501 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>SeTracker</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta
+      http-equiv="Cache-Control"
+      content="no-cache, no-store, must-revalidate"
+    />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <link rel="icon" href="data:;base64,=" />
+    <script
+      src="https://d.adsplus.com.cn/adsplus2.8.1.js?appid=adp-app-3830653900"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+      }
+      body {
+        font-family: Arial, å¾®è½¯éé», Helvetica, sans-serif;
+        overflow-x: hidden;
+        background: #ffffff;
+      
+        display: flex;
+        flex-direction: column;
+      }
+      .container {
+        flex: 1;
+        padding: 20px 5% 0;
+        box-sizing: border-box;
+      }
+      .header {
+        color: #fff;
+        background: #008b8b;
+        padding: 16px 0;
+      }
+      .header p {
+        margin: 0 0 0 16px;
+        padding: 0;
+        font-size: 16px;
+      }
+      .cont {
+        margin-top: 20px;
+        flex: 1;
+      }
+      .app_icon {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 10px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+      }
+      #appIcon1 {
+        background-image: url(image.png);
+      }
+      #appIcon2 {
+        background-image: url(image.png);
+      }
+      .app_name {
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 16px;
+        min-height: 50px;
+      }
+      .app_tip {
+        font-size: 13px;
+        color: #999;
+        font-weight: normal;
+        display: block;
+        margin-top: 4px;
+      }
+      .btn_box {
+        width: 100%;
+        margin-bottom: 12px;
+      }
+      .btn_box:last-child {
+        margin-bottom: 0;
+      }
+      .btn_box a {
+        display: block;
+        width: 100%;
+        height: 48px;
+        line-height: 48px;
+        color: #cbe7ff;
+        background-color: #5f9ea0;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+        padding-left: 48px;
+        background-repeat: no-repeat;
+        background-position: 16px center;
+        background-size: 24px;
+        font-size: 16px;
+        border-radius: 6px;
+        box-sizing: border-box;
+      }
+      .wrapper {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 5%;
+        position: relative;
+        width: 100%;
+      }
+      .iphone_a {
+        background-image: url(image.png);
+      }
+      .android_a {
+        background-image: url(image.png);
+      }
+      #copyright {
+        text-align: center;
+        padding: 20px 0 15px;
+        margin: 0;
+        font-size: 13px;
+        background: #ffffff;
+      }
+      #copyright a {
+        color: #999;
+        text-decoration: none;
+        margin: 0 8px;
+      }
+      .btn_box {
+        visibility: hidden;
+      }
+      .show-buttons .btn_box {
+        visibility: visible;
+      }
+      .center-spinner {
+        position: absolute;
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 50px;
+        height: 50px;
+        border: 5px solid #e0e0e0;
+        border-top-color: #008b8b;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+        z-index: 100;
+      }
+      @keyframes spin {
+        to { transform: translate(-50%, -50%) rotate(360deg); }
+      }
+      #containerAdId {
+	  margin-top: 20px;
+        margin: 10px 0;
+        text-align: center;
+        min-height: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="wrapper">
+        <div class="cont">
+          <div id="appIcon2" class="app_icon"></div>
+          <div class="app_name">
+            SeTracker2<br /><span class="app_tip">(For kids watch)</span>
+          </div>
+          <div class="btn_box">
+            <a
+              class="iphone_a"
+              href="https://apps.apple.com/cn/app/setracker2/id1136532910"
+            >
+              <span>download</span>
+            </a>
+          </div>
+          <div class="btn_box">
+            <a
+              class="android_a"
+              href="https://play.google.com/store/apps/details?id=com.tgelec.setracker"
+            >
+              <span>download</span>
+            </a>
+          </div>
+        </div>
+        <div class="cont">
+          <div id="appIcon1" class="app_icon"></div>
+          <div class="app_name">
+            SeTracker<br /><span class="app_tip">(For elderly watch/tracker)</span>
+          </div>
+          <div class="btn_box">
+            <a
+              class="iphone_a"
+              href="https://apps.apple.com/cn/app/setracker/id1013700164"
+            >
+              <span>download</span>
+            </a>
+          </div>
+          <div class="btn_box">
+            <a
+              class="android_a"
+              href="https://play.google.com/store/apps/details?id=org.zywx.wbpalmstar.widgetone.uexaaagg10003"
+            >
+              <span>download</span>
+            </a>
+          </div>
+        </div>
+        <div class="center-spinner" id="centerSpinner"></div>
+      </div>
+    </div>
+       <div style="height:10px"></div>
+    
+          <!-- ========== éç¥æ¨ªå¹ ç´æ¥æ¾å¥bodyé¡¶é¨ ========== -->
+<div style="background-color:#5f7da0; color:#ffffff; padding:10px 12px; position:relative; box-sizing:border-box; font-family:system-ui, -apple-system, sans-serif;">
+    <!-- å³é­æé® -->
+    <button onclick="this.parentElement.style.display='none'" style="position:absolute; right:8px; top:50%; transform:translateY(-50%); background:transparent; border:none; color:#fff; font-size:24px; cursor:pointer; padding:0; width:32px; height:32px; display:flex; align-items:center; justify-content:center;">Ã</button>
+    <!-- æå­åºå å³ä¾§é¢çç©ºç½é²æ­¢é®æ¡ -->
+    <div id="ad-notice-content" style="font-size:15px; line-height:1.5; padding-right:40px;"></div>
+</div>
+<script>
+(function(){
+  const textDom = document.getElementById('ad-notice-content');
+// æµè§å¨çå®è¯­è¨
+const browserLang = (navigator.language || '').toLowerCase().trim();
+const isZh = browserLang.indexOf('zh') === 0;
+    if(isZh){
+        textDom.innerText = 'SeTracker2,SeTrackerÂ· No credit card required for download, no fees. Please verify page information carefully.';
+    }else{
+        textDom.innerText = "SeTracker2,SeTrackerÂ· No credit card required for download, no fees. Please verify page information carefully.";
+    }
+})();
+</script>
+<!-- ============================================= -->
+    <div style="height:20px"></div>
+    
+    <div id="containerAdId"></div>
+    <p id="copyright">
+      <a href="https://www.myaqsh.com/privacy2.html" target="_blank">User Agreement</a>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="https://www.myaqsh.com/privacy2.html" target="_blank">Privacy Policy</a>
+      <br /><br />
+      <a href="http://beian.miit.gov.cn" target="_blank">ç²¤ICPå¤17024594å·-1</a>
+    </p>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        try {
+          loadFeedAd(null, "containerAdId", "280px", function (result) {});
+        } catch (error) {}
+        const spinner = document.getElementById('centerSpinner');
+        setTimeout(() => {
+          if (spinner && spinner.parentNode) {
+            spinner.parentNode.removeChild(spinner);
+          }
+          document.body.classList.add('show-buttons');
+        }, 1000);
+      });
+    </script>
+    <!-- ========== music player (bottom bar) ========== -->
+    <style>
+      #musicBar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 999;
+        background: #008b8b;
+        color: #fff;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+        box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.3);
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 13px;
+      }
+      #musicBar.mb-hidden { display: none; }
+      #musicBar .mb-info {
+        flex: 1 1 40%;
+        min-width: 110px;
+        overflow: hidden;
+      }
+      #mbTitle {
+        display: block;
+        font-weight: bold;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #mbSub {
+        display: block;
+        font-size: 11px;
+        opacity: 0.8;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #musicBar .mb-progress {
+        flex: 1 1 100%;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 11px;
+        order: 10;
+      }
+      #mbSeek { flex: 1; accent-color: #fff; }
+      #musicBar .mb-controls {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+      #musicBar .mb-controls button,
+      #musicBar .mb-actions button {
+        background: rgba(255, 255, 255, 0.18);
+        border: none;
+        color: #fff;
+        cursor: pointer;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #mbPlay {
+        background: #fff;
+        color: #008b8b;
+        font-size: 16px;
+        width: 42px;
+        height: 42px;
+      }
+      #musicBar .mb-actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      #mbVol { width: 70px; accent-color: #fff; }
+      #mbPlay.pulse { animation: mbPulse 1.2s ease-in-out infinite; }
+      @keyframes mbPulse {
+        0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7); }
+        50% { transform: scale(1.08); box-shadow: 0 0 0 8px rgba(255, 255, 255, 0); }
+      }
+      #mbReopen {
+        position: fixed;
+        right: 12px;
+        bottom: 12px;
+        z-index: 999;
+        display: none;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        border: none;
+        background: #008b8b;
+        color: #fff;
+        font-size: 20px;
+        cursor: pointer;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+      }
+      body { padding-bottom: 78px; }
+    </style>
+
+    <div id="musicBar">
+      <div class="mb-info">
+        <span id="mbTitle">Музыка</span>
+        <span id="mbSub">Загрузка музыки…</span>
+      </div>
+      <div class="mb-controls">
+        <button id="mbPrev" type="button" title="Предыдущий">&#9198;</button>
+        <button id="mbPlay" type="button" title="Играть / Пауза">&#9654;</button>
+        <button id="mbNext" type="button" title="Следующий">&#9197;</button>
+      </div>
+      <div class="mb-actions">
+        <input type="range" id="mbVol" min="0" max="1" step="0.05" value="0.8" title="Громкость" />
+        <button id="mbClose" type="button" title="Скрыть">&#10005;</button>
+      </div>
+      <div class="mb-progress">
+        <span id="mbCur">0:00</span>
+        <input type="range" id="mbSeek" min="0" max="1000" value="0" />
+        <span id="mbDur">0:00</span>
+      </div>
+    </div>
+    <button id="mbReopen" type="button" title="Показать плеер">&#127925;</button>
+    <audio id="mbAudio" preload="auto"></audio>
+    <script src="music-list.js"></script>
+
+    <script>
+    (function () {
+      var audio = document.getElementById('mbAudio');
+      var bar = document.getElementById('musicBar');
+      var $ = function (id) { return document.getElementById(id); };
+      // Список треков сайта: генерируется скриптом regen-music-list.js
+      // (music-list.js — для локального file://, music.json — для Pages/http)
+      var AUTO_TRACKS = window.MUSIC_TRACKS || [];
+      var playlist = []; // { url, name, blob }
+      var current = -1;
+
+      function fmt(t) {
+        if (!isFinite(t)) return '0:00';
+        t = Math.floor(t);
+        var m = Math.floor(t / 60);
+        var s = t % 60;
+        return m + ':' + (s < 10 ? '0' : '') + s;
+      }
+
+      function revokeAll() {
+        playlist.forEach(function (p) {
+          if (p.blob && p.url) URL.revokeObjectURL(p.url);
+        });
+      }
+
+      function playIndex(i) {
+        if (!playlist.length) return;
+        current = ((i % playlist.length) + playlist.length) % playlist.length;
+        var p = playlist[current];
+        audio.src = p.url;
+        $('mbTitle').textContent = p.name;
+        $('mbSub').textContent = (current + 1) + ' / ' + playlist.length;
+        audio.play().catch(function (err) {
+          // Браузер не дал автозапуск без нажатия — подсказываем
+          if (err && err.name === 'NotAllowedError') {
+            $('mbPlay').classList.add('pulse');
+            $('mbSub').textContent = 'Нажми Play, чтобы включить музыку';
+          }
+        });
+      }
+
+      function setPlaylist(items, start) {
+        revokeAll();
+        playlist = items;
+        if (start == null) start = 0;
+        playIndex(start);
+      }
+
+      $('mbPlay').onclick = function () {
+        if (!playlist.length) { loadAutoPlaylist(); return; }
+        if (audio.paused) audio.play().catch(function () {});
+        else audio.pause();
+      };
+      $('mbNext').onclick = function () { if (playlist.length) playIndex(current + 1); };
+      $('mbPrev').onclick = function () { if (playlist.length) playIndex(current - 1); };
+      audio.addEventListener('ended', function () { playIndex(current + 1); });
+      audio.addEventListener('play', function () {
+        $('mbPlay').textContent = '\u23F8';
+        $('mbPlay').classList.remove('pulse');
+      });
+      audio.addEventListener('pause', function () { $('mbPlay').textContent = '\u25B6'; });
+      audio.addEventListener('loadedmetadata', function () { $('mbDur').textContent = fmt(audio.duration); });
+      audio.addEventListener('timeupdate', function () {
+        $('mbCur').textContent = fmt(audio.currentTime);
+        if (audio.duration) $('mbSeek').value = Math.round((audio.currentTime / audio.duration) * 1000);
+      });
+      $('mbSeek').oninput = function () {
+        if (audio.duration) audio.currentTime = ($('mbSeek').value / 1000) * audio.duration;
+      };
+      $('mbVol').oninput = function () { audio.volume = parseFloat($('mbVol').value); };
+      audio.volume = 0.8;
+
+      $('mbClose').onclick = function () {
+        bar.classList.add('mb-hidden');
+        $('mbReopen').style.display = 'block';
+      };
+      $('mbReopen').onclick = function () {
+        bar.classList.remove('mb-hidden');
+        $('mbReopen').style.display = 'none';
+      };
+
+      // Плеер без выбора папки: музыка берётся из той же папки, где лежит сайт.
+      // 1) music.json рядом с сайтом (список имён файлов) — работает на GitHub Pages;
+      // 2) если его нельзя скачать (например, открыто через file://) — встроенный список AUTO_TRACKS
+      function loadAutoPlaylist() {
+        // ?_= — чтобы CDN GitHub Pages не отдавал закэшированный старый список
+        fetch('./music.json?_=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (list) {
+            var names = list && list.length ? list : AUTO_TRACKS;
+            if (names && names.length) {
+              setPlaylist(names.map(function (n) {
+                return { url: n, name: String(n).split('/').pop() };
+              }), 0);
+            } else {
+              $('mbSub').textContent = 'Аудиофайлов в папке не найдено';
+            }
+          })
+          .catch(function () {
+            if (AUTO_TRACKS.length) {
+              setPlaylist(AUTO_TRACKS.map(function (n) {
+                return { url: n, name: String(n).split('/').pop() };
+              }), 0);
+            }
+          });
+      }
+
+      loadAutoPlaylist();
+    })();
+    </script>
+
+  </body>
+</html>
