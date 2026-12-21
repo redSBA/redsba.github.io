@@ -1,4 +1,5 @@
 # zюзя | 🇰🇿 снюс
+# мда
 # Демонстрационный VLESS URI; не подключается. example.com — зарезервированный домен.
 # Условная дата окончания: 2099-01-01 (не является настройкой VLESS)
 vless://df4227c3-8886-4813-bec8-8e3545823993@example.com:443?encryption=none&security=tls&sni=example.com&fp=chrome&type=tcp#%D0%B7%D1%8E%D0%B7%D1%8F%20%F0%9F%87%B0%F0%9F%87%BF%20%D1%81%D0%BD%D1%8E%D1%81
